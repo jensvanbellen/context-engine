@@ -1,0 +1,11 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "planner": "src/context_engine/graph.py:graph"
+  },
+  "python_version": "3.12",
+  "env": ".env",
+  "http": {
+    "app": "src/context_engine/server.py:app"
+  }
+}
