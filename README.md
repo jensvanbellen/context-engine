@@ -50,3 +50,8 @@ slack_listener.py     # demo-only Socket-Mode inbound
 skills/plan-feature/  # the Claude Code skill (trigger + delivery)
 langgraph.json        # graph + http app registration
 ```
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for
+copyright information.

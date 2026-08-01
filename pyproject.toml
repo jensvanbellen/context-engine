@@ -3,6 +3,7 @@ name = "context-engine"
 version = "0.1.0"
 description = "Planning agent between Unblocked (context) and Claude Code (execution)"
 readme = "README.md"
+license = { text = "Apache-2.0" }
 requires-python = ">=3.12,<3.15"
 dependencies = [
     "langgraph-cli[inmem]>=0.4.0,<0.5.0",

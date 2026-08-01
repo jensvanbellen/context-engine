@@ -1,6 +1,7 @@
 ---
 name: plan-feature
-description: Turn a feature request into a researched, per-repo implementation plan. Calls the context-engine planning agent (Unblocked-backed research + Slack escalation), writes plans/<slug>.md, and hands it to THIS Claude Code session to implement. Trigger when the user describes a feature/change they want built and asks for a plan or to implement it.
+description: Turn a feature request into a researched, per-repo implementation plan. Calls the context-engine planning agent (Unblocked-backed research + Slack escalation), writes a slug-named plan under plans/, and hands it to THIS Claude Code session to implement. Trigger when the user describes a feature/change they want built and asks for a plan or to implement it.
+license: Apache-2.0
 ---
 
 # plan-feature
